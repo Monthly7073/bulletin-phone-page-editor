@@ -1,8 +1,8 @@
-﻿# Bulletin Phone Page Editor
+# Bulletin Phone Page Editor
 
-A self-contained progressive web app (PWA) for Immaculate Conception Church, Columbus, for making small fixes to the bulletin phone page without re-running the import. Staff use only, not for parishioners.
+A self-contained progressive web app (PWA) for churches, for making small fixes to the bulletin phone page without re-running the import. Staff use only, not for parishioners.
 
-**Current version:** 1.0
+**Current version:** 2.0
 
 ## Install
 
